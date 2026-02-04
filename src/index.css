@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@font-face {
+  font-family: valorant;
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("/fonts/Valorant.ttf") format("truetype");
+}
+@theme {
+  --font-valorant: "valorant";
+}
