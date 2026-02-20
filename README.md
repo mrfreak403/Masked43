@@ -1,16 +1,13 @@
-# React + Vite
+# Masked43
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Share your secrets, thoughts, and confessions anonymously on Masked-43. Connect with your community, engage in discussions, and express yourself freely.
 
-Currently, two official plugins are available:
+![License](https://img.shields.io/badge/license-MIT-green) ![Version](https://img.shields.io/badge/version-1.0.0-blue) ![Language](https://img.shields.io/badge/language-JavaScript-yellow) ![Framework](https://img.shields.io/badge/framework-React.js-orange) ![GitHub](https://img.shields.io/badge/GitHub-mrfreak403/Masked43-black?logo=github) ![Build Status](https://img.shields.io/github/actions/workflow/status/mrfreak403/Masked43/ci.yml?branch=main)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ℹ️ Project Information
 
-## React Compiler
+- **👤 Author:** mrfreak403
+- **📦 Version:** 1.0.0
+- **📄 License:** MIT
+- **📂 Repository:** [https://github.com/mrfreak403/Masked43](https://github.com/mrfreak403/Masked43)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
